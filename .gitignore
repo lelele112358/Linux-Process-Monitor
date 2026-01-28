@@ -1,0 +1,27 @@
+
+---
+
+## `.gitignore`
+```gitignore
+#***************************************************************
+# File: .gitignore
+# Description:
+#   Git ignore rules for this C project.
+#***************************************************************
+
+procmon
+*.o
+*.out
+*.exe
+build/
+bin/
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+core
+core.*
+vgcore.*
+gmon.out
+*.log
